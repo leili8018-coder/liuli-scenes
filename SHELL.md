@@ -1,6 +1,6 @@
 # 壳的索引格式（schema 2）
 
-`liuli-shell` 读同一个 `index.json`，只是多认一个 `plugins[]` 数组和 `category` 字段。
+`boli-shell` 读同一个 `index.json`，只是多认一个 `plugins[]` 数组和 `category` 字段。
 老的 `scenes[]` 不用动，壳会自动归到「场景」。
 
 ## 分类
@@ -37,4 +37,4 @@
 
 - `version` 比本机大 → 壳显示「更新」
 - `file` 相对 `index.json`，也可以写绝对 https
-- 包结构、manifest、限制见 `README.md`（场景包规范）与 `liuli-shell` 的 `repo/README.md`
+- 包结构、manifest、限制见 `README.md`（场景包规范）与 `boli-shell` 的 `repo/README.md`
