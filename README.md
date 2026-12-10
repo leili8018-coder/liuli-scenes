@@ -7,11 +7,22 @@ App 通过 `index.json` 拉列表，按需下载 `scenes/<id>.zip`，装到本�
 
 ---
 
-## 目录
+## 目录（按分类）
 
-- `index.json` —— 索引，App 拉这个决定有哪些场景、有没有更新
-- `scenes/<id>.zip` —— 场景包
-- `previews/<id>.png` —— 列表缩略图（可选）
+```
+index.json               索引，App 拉这个决定有哪些包、有没有更新
+packs/scene/<id>.zip     场景
+packs/player/<id>.zip    播放器
+packs/theme/<id>.zip     主题
+packs/visual/<id>.zip    可视化
+packs/tool/<id>.zip      工具
+packs/other/<id>.zip     其他
+previews/<id>.png        列表缩略图（可选）
+scenes/<id>.zip          旧路径，保留兼容，不再新增
+```
+
+分类看 `index.json` 里的 `category`；文件夹只是给人看的，壳不靠路径判断。
+老的 `scenes[]` 条目不用动，壳会自动归到「场景」。
 
 ---
 
