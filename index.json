@@ -1,6 +1,24 @@
 {
-  "schema": 1,
-  "updated": "2026-12-08T18:40:00Z",
+  "schema": 2,
+  "name": "琉璃壳 · 插件仓库",
+  "updated": "2026-12-10T00:00:00Z",
   "engine": 1,
+  "categories": ["scene", "player", "theme", "visual", "tool", "other"],
+  "plugins": [
+    {
+      "id": "demo_dawn",
+      "name": "演示·晨雾",
+      "category": "scene",
+      "version": 1,
+      "api": 1,
+      "author": "leili",
+      "desc": "验证安装链路用的最小场景包：一条渐变，带昼夜和环视",
+      "file": "scenes/demo_dawn.zip",
+      "sha256": "87408a90da5d4b253c46b3112e4846aa305e35258406f1ffc454b9e8dee8b789",
+      "size": 698,
+      "preview": "",
+      "entry": "main.glsl"
+    }
+  ],
   "scenes": []
 }
