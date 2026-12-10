@@ -5,6 +5,8 @@
 
 ## 分类
 
+包放在 `packs/<category>/<id>.zip`，文件夹按分类分好；索引里的 `category` 才是壳认的字段。
+
 | key | 中文 |
 |---|---|
 | scene | 场景 |
@@ -25,7 +27,7 @@
   "api": 1,
   "author": "leili",
   "desc": "一句话介绍",
-  "file": "scenes/demo_dawn.zip",
+  "file": "packs/scene/demo_dawn.zip",
   "sha256": "可选，填了必须完全一致",
   "size": 698,
   "preview": "可选，相对路径或绝对地址",
