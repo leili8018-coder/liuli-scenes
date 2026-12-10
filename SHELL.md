@@ -5,7 +5,7 @@
 
 ## 分类
 
-包放在 `packs/<category>/<id>.zip`，文件夹按分类分好；索引里的 `category` 才是壳认的字段。
+场景放 `scenes/<id>.zip`、写进 `scenes[]`；其它放 `plugins/<category>/<id>.zip`、写进 `plugins[]`。
 
 | key | 中文 |
 |---|---|
@@ -20,16 +20,16 @@
 
 ```json
 {
-  "id": "demo_dawn",
-  "name": "演示·晨雾",
-  "category": "scene",
+  "id": "liuli_player",
+  "name": "琉璃播放器",
+  "category": "player",
   "version": 1,
   "api": 1,
   "author": "leili",
   "desc": "一句话介绍",
-  "file": "packs/scene/demo_dawn.zip",
+  "file": "plugins/player/liuli_player.zip",
   "sha256": "可选，填了必须完全一致",
-  "size": 698,
+  "size": 0,
   "preview": "可选，相对路径或绝对地址",
   "entry": "manifest.json"
 }
